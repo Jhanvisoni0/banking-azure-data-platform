@@ -14,7 +14,7 @@ This platform ingests, transforms, and serves all 3 data sources through a Medal
 
 ## Architecture
 
-<img width="1184" height="789" alt="architecture_diagram (1)" src="https://github.com/user-attachments/assets/bd3c4e16-9f61-437a-a11b-61c54cb83784" />
+<img width="1184" height="789" alt="architecture_diagram (1)" src="architecture/architecture_diagram" />
 
 
 | Component | Purpose |
